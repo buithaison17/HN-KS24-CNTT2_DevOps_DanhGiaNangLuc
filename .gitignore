@@ -9,5 +9,7 @@ build/
 .DS_Store
 *.log
 secrets.properties
+# Mọi file môi trường chứa giá trị thật đều bị bỏ qua
 .env
-!env.example
+.env.*
+!.env.example
