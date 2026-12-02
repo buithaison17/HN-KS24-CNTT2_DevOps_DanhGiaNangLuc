@@ -19,5 +19,8 @@ WORKDIR /app
 COPY --from=build --chown=sonbui:sonbui /workspace/build/libs/*.jar /app/app.jar
 # Run as non-root user
 USER 1001
+# Version hiển thị ở /api/version, truyền qua --build-arg APP_VERSION
+ARG APP_VERSION=dev
+ENV APP_VERSION=${APP_VERSION}
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "app.jar"]
