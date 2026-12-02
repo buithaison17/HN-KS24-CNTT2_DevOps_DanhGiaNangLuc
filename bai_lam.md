@@ -1,8 +1,8 @@
 ﻿# Bài làm DevOps – ShopLite
 
-Họ tên:
+Họ tên: Bùi Thái Sơn
 Mã sinh viên:
-Lớp:
+Lớp: HN-K24-CNTT2
 Repository: https://github.com/buithaison17/HN-KS24-CNTT2_DevOps_DanhGiaNangLuc
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
